@@ -193,7 +193,7 @@ Upload all files to any static hosting service (Vercel, Cloudflare Pages, etc.)
 
 ## 📝 License
 
-This project is created for educational purposes as part of the Computer Programming 1 course at Jose Rizal University.
+This project is created for educational purposes as part of the Computer Programming 2 course at Jose Rizal University.
 
 ## 🤝 Contributing
 
@@ -207,4 +207,4 @@ Jose Rizal University
 
 ---
 
-**Built with dedication for Computer Programming 1** 🎓
+**Built with dedication for Computer Programming 2** 🎓
